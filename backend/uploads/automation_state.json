@@ -1,7 +1,5 @@
 {
   "rss_urls": [
-    "https://www.bbc.com/hindi/articles/crwy4wvyxvdlo?at_medium=rss&at_campaign=rss",
-    "https://www.bbc.com/hindi/articles/crwy8p6z5zp5o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/crwyd35p50yeo?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/crwydvxg080jo?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/crwyq5dv9z25o?at_medium=rss&at_campaign=rss",
@@ -99,6 +97,7 @@
     "https://www.bbc.com/hindi/articles/cvj6jplkgzd2o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cvj6l7xgrlg2o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cvlyd383g37wo?at_medium=rss&at_campaign=rss",
+    "https://www.bbc.com/hindi/articles/cvlyj0gpdj8eo?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cvlyj3941n67o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cvlyj5wwd6p6o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cvn0jjr67yylo?at_medium=rss&at_campaign=rss",
@@ -146,6 +145,7 @@
     "https://www.bbc.com/hindi/articles/cwe9epr9gjrzo?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwe9l528l92ro?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwg7kllgn1y4o?at_medium=rss&at_campaign=rss",
+    "https://www.bbc.com/hindi/articles/cwj3k2074g5do?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwj3kv1177m7o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwjdmrn83j3ko?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwkg53kg950ro?at_medium=rss&at_campaign=rss",
@@ -503,12 +503,6 @@
   ],
   "runs": [
     {
-      "date": "2026-10-06",
-      "story": null,
-      "rss_count": 3,
-      "at": "2026-10-06T06:42:50.587109+00:00"
-    },
-    {
       "date": "2026-10-07",
       "story": null,
       "rss_count": 4,
@@ -861,6 +855,12 @@
       "story": null,
       "rss_count": 2,
       "at": "2026-12-05T08:14:50.544819+00:00"
+    },
+    {
+      "date": "2026-12-06",
+      "story": null,
+      "rss_count": 3,
+      "at": "2026-12-06T07:59:23.187960+00:00"
     }
   ]
 }
