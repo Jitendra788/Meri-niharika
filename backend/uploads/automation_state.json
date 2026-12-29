@@ -1,6 +1,5 @@
 {
   "rss_urls": [
-    "https://www.bbc.com/hindi/articles/cvgjxxr6rnno?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cvgl232rx8do?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cvgl7wdy25dko?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cvglj13432yo?at_medium=rss&at_campaign=rss",
@@ -433,6 +432,7 @@
     "https://www.bbc.com/hindi/watch/cw9872jljp2yo?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/watch/cwdr172zd6ylo?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/watch/cwj0ljlqn3g2o?at_medium=rss&at_campaign=rss",
+    "https://www.bbc.com/hindi/watch/cwj33e4x1k34o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/watch/cwjddk4xrn9ro?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/watch/cwlymyne2nnpo?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/watch/cwm25m82z2e9o?at_medium=rss&at_campaign=rss",
@@ -502,12 +502,6 @@
     "https://www.bbc.com/sport/cricket/articles/czdev6lp8p9o?at_medium=rss&at_campaign=rss"
   ],
   "runs": [
-    {
-      "date": "2026-10-29",
-      "story": null,
-      "rss_count": 2,
-      "at": "2026-10-29T06:14:39.378841+00:00"
-    },
     {
       "date": "2026-10-30",
       "story": null,
@@ -861,6 +855,12 @@
       "story": null,
       "rss_count": 4,
       "at": "2026-12-28T07:13:04.684929+00:00"
+    },
+    {
+      "date": "2026-12-29",
+      "story": null,
+      "rss_count": 2,
+      "at": "2026-12-29T07:33:09.108921+00:00"
     }
   ]
 }
