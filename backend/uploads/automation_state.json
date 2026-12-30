@@ -1,8 +1,5 @@
 {
   "rss_urls": [
-    "https://www.bbc.com/hindi/articles/cvgl232rx8do?at_medium=rss&at_campaign=rss",
-    "https://www.bbc.com/hindi/articles/cvgl7wdy25dko?at_medium=rss&at_campaign=rss",
-    "https://www.bbc.com/hindi/articles/cvglj13432yo?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cvglrg7j029no?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cvglw98ee055o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cvglyly7y98o?at_medium=rss&at_campaign=rss",
@@ -100,6 +97,7 @@
     "https://www.bbc.com/hindi/articles/cwe8le1yz482o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwe9epr9gjrzo?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwe9l528l92ro?at_medium=rss&at_campaign=rss",
+    "https://www.bbc.com/hindi/articles/cwg770d2lrg5o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwg7kllgn1y4o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwj05305y3j2o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwj3355ep844o?at_medium=rss&at_campaign=rss",
@@ -125,6 +123,7 @@
     "https://www.bbc.com/hindi/articles/cwm26vlglm76o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwm2mee7m17zo?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwn73gl0nn3jo?at_medium=rss&at_campaign=rss",
+    "https://www.bbc.com/hindi/articles/cwn88r1y0p23o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwn8d2e8r2j4o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwnv01vqge42o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cwnvll7q547zo?at_medium=rss&at_campaign=rss",
@@ -412,6 +411,7 @@
     "https://www.bbc.com/hindi/watch/cq777jz32yd7o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/watch/cq99epx98l44o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/watch/cqdjjelg01k1o?at_medium=rss&at_campaign=rss",
+    "https://www.bbc.com/hindi/watch/cqe88y24k799o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/watch/cqj6l3xdkx09o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/watch/cqlyj8j0lklgo?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/watch/cqr77rxkkp4po?at_medium=rss&at_campaign=rss",
@@ -502,12 +502,6 @@
     "https://www.bbc.com/sport/cricket/articles/czdev6lp8p9o?at_medium=rss&at_campaign=rss"
   ],
   "runs": [
-    {
-      "date": "2026-10-30",
-      "story": null,
-      "rss_count": 4,
-      "at": "2026-10-30T06:14:39.235477+00:00"
-    },
     {
       "date": "2026-10-31",
       "story": null,
@@ -861,6 +855,12 @@
       "story": null,
       "rss_count": 2,
       "at": "2026-12-29T07:33:09.108921+00:00"
+    },
+    {
+      "date": "2026-12-30",
+      "story": null,
+      "rss_count": 2,
+      "at": "2026-12-30T06:59:53.009876+00:00"
     }
   ]
 }
