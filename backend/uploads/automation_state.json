@@ -1,6 +1,5 @@
 {
   "rss_urls": [
-    "https://www.bbc.com/hindi/articles/cvgqv5x74pjo?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cvgqzd5yvr2o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cvgv8e46de2o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cvgvrv2rg8no?at_medium=rss&at_campaign=rss",
@@ -51,6 +50,7 @@
     "https://www.bbc.com/hindi/articles/cw073dx1p734o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cw07l3kjjx4go?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cw0k6z47j76jo?at_medium=rss&at_campaign=rss",
+    "https://www.bbc.com/hindi/articles/cw0kkg7vpd53o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cw1468jnrp26o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cw146d2yx761o?at_medium=rss&at_campaign=rss",
     "https://www.bbc.com/hindi/articles/cw1ll59yl9veo?at_medium=rss&at_campaign=rss",
@@ -503,12 +503,6 @@
   ],
   "runs": [
     {
-      "date": "2026-11-02",
-      "story": null,
-      "rss_count": 4,
-      "at": "2026-11-02T06:37:05.497508+00:00"
-    },
-    {
       "date": "2026-11-03",
       "story": null,
       "rss_count": 5,
@@ -861,6 +855,12 @@
       "story": null,
       "rss_count": 1,
       "at": "2027-01-01T07:28:05.018992+00:00"
+    },
+    {
+      "date": "2027-01-02",
+      "story": null,
+      "rss_count": 5,
+      "at": "2027-01-02T06:56:23.984600+00:00"
     }
   ]
 }
